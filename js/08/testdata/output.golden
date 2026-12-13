@@ -1,0 +1,6 @@
+lastSeen is a Date: true 2026-03-05T09:00:00.000Z
+tags: beta, admin
+theme: dark
+visits: 12345678901234567890
+total is Money: false
+error: restoredBasket.total.add is not a function

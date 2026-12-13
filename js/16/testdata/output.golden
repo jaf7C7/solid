@@ -1,0 +1,9 @@
+email to ada@example.com: Welcome aboard, Ada Lovelace!
+2026-03-05T09:00:00Z user=u1 name="Ada Lovelace" action=account.created
+2026-03-05T09:00:01Z user=u1 name="Ada Lovelace" action=consent.marketing.granted
+email to sam@example.com: Welcome aboard, Sam!
+2026-03-05T09:00:00Z user=u2 name="Sam" action=account.created
+2026-03-05T09:00:01Z user=u2 name="Sam" action=consent.marketing.granted
+email to bart@example.com: Welcome aboard, Bartholomew Montgom…!
+2026-03-05T09:00:00Z user=u3 name="Bartholomew Montgom…" action=account.created
+2026-03-05T09:00:01Z user=u3 name="Bartholomew Montgom…" action=consent.marketing.granted

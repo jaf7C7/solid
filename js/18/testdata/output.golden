@@ -1,0 +1,5 @@
+{}
+{"email":["email must be an email address"],"password":["password must be at least 10 characters"],"confirm":["confirm must match password"],"plan":["plan must be one of free, pro, team"]}
+{"email":["email is required"],"password":["password is required","password must be at least 10 characters"],"confirm":["confirm must match password"]}
+--- delivery form
+error: unknown validation rule "ukPostcode"

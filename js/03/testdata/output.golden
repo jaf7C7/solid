@@ -1,0 +1,5 @@
+assignments are sticky: true
+only live variants used: true
+control share within 45-55%: true
+stopped experiment serves control: true
+error: no experiment called "dark-mode"

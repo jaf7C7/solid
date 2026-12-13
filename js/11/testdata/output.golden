@@ -1,0 +1,3 @@
+file + missing file: Teapot
+  source failed: ENOENT: no such file or directory, open '$TMP/missing.json'
+file + fixtures: error: s.fetchAll(...).then is not a function

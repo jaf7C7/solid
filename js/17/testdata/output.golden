@@ -1,0 +1,6 @@
+Map:
+  maxUploadMb=50
+  signupsOpen=false
+  theme="light"
+ReadOnlySettings:
+  error: settings are read-only (tried to set "maxUploadMb")

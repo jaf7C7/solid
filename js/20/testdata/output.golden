@@ -1,0 +1,15 @@
+hunter2                ■■□□ Fair (#f9a825)
+    - Use at least 12 characters.
+    - Add a symbol, like ! or #.
+password123            ■□□□ Weak (#e65100)
+    - Use at least 12 characters.
+    - Add a symbol, like ! or #.
+    - This password is too common.
+correcthorsebattery    ■■□□ Fair (#f9a825)
+    - Add a number.
+    - Add a symbol, like ! or #.
+c0rrect-h0rse-battery  ■■■■ Strong (#2e7d32)
+hash scheme: scrypt$16384
+right password matches: true
+wrong password matches: false
+error: refusing to hash an unacceptable password

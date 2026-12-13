@@ -1,0 +1,4 @@
+2026-03-01  £35.99
+2026-03-02  £45.50
+total       £81.49
+error: orders must implement: findById, findByCustomer, save, remove, archiveBefore, count, exportCsv

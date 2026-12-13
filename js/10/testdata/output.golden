@@ -1,0 +1,7 @@
+{"id":"acc_1","email":"ada@example.com","plan":"free","seats":1}
+{"id":"acc_2","email":"alan@example.com","plan":"pro","seats":5}
+error: ada@example.com already has an account
+error: invalid email "grace"
+{"id":"acc_1","email":"ada@example.com","plan":"team","seats":25}
+error: unknown plan "enterprise"
+error: no account acc_9

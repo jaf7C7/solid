@@ -1,0 +1,12 @@
+[bar] notes.txt: starting (13 bytes)
+[bar] notes.txt: ##........ 25%
+[bar] notes.txt: retrying chunk 1 (connection reset)
+[bar] notes.txt: #####..... 50%
+[bar] notes.txt: #######... 75%
+[bar] notes.txt: ########## 100%
+[bar] notes.txt: done -> https://files.example.com/notes.txt
+[bar] broken.bin: starting (8 bytes)
+[bar] broken.bin: #####..... 50%
+[bar] broken.bin: failed: chunk 1 is corrupt
+[share] copy link for photo.jpg: https://files.example.com/photo.jpg
+error: this.listener.onStart is not a function

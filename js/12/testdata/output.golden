@@ -1,0 +1,6 @@
+raised INV-0001 INV-0002 INV-0003
+error: invoice amount must be positive
+error: no invoice INV-0099
+overdue on 2026-02-20: none
+overdue on 2026-03-05: INV-0002 Globex (due 2026-02-24)
+overdue on 2026-04-01: INV-0002 Globex (due 2026-02-24), INV-0003 Initech (due 2026-03-22)

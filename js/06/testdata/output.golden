@@ -1,0 +1,22 @@
+cart badge: 0 items
+greeting: Hello, Ada
+theme toggle: ☀
+cart badge: 0 items
+greeting: Hello, Ada
+theme toggle: ☀
+cart badge: 2 items
+greeting: Hello, Ada
+theme toggle: ☀
+cart badge: 2 items
+greeting: Hello, Ada
+theme toggle: ☾
+cart badge: 2 items
+greeting: Hello, Ada
+theme toggle: ☾
+cart badge: 2 items
+greeting: Hello, Ada Lovelace
+theme toggle: ☾
+---
+cartBadge rendered 6 times
+greeting rendered 6 times
+themeToggle rendered 6 times

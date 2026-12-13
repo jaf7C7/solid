@@ -1,0 +1,4 @@
+<img class="avatar" src="/img/ada.png" alt="Ada Lovelace" width="32" height="32">
+<span class="avatar" title="Alan Turing" style="width:48px">AT</span>
+error: renderAvatar expects a User
+error: User needs a database connection

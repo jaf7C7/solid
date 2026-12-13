@@ -1,0 +1,11 @@
+200 {"customer":"cus_42","status":"active","failedPayments":0}
+200 {"customer":"cus_42","status":"past_due","failedPayments":1}
+200 {"customer":"cus_42","status":"past_due","failedPayments":2}
+200 {"customer":"cus_42","status":"active","failedPayments":0}
+401 invalid signature
+200 {"customer":"cus_42","status":"past_due","failedPayments":1}
+200 {"customer":"cus_42","status":"past_due","failedPayments":2}
+200 {"customer":"cus_42","status":"cancelled","failedPayments":3}
+409 subscription already cancelled
+202 ignored
+400 invalid JSON
