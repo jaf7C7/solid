@@ -1,0 +1,5 @@
+request 1 at +0s: allowed=true
+request 2 at +100ms: allowed=true
+request 3 at +200ms: allowed=true
+request 4 at +300ms: allowed=false
+request 5 at +2s: allowed=true

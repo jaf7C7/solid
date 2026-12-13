@@ -1,0 +1,27 @@
+<h1>Invoice INV-0042</h1>
+<p>Bill to: Acme &amp; Sons</p>
+<table>
+  <tr><td>Widget</td><td>3</td><td>£37.50</td></tr>
+  <tr><td>Gadget &lt;large&gt;</td><td>1</td><td>£49.99</td></tr>
+</table>
+<p>Subtotal: £87.49</p>
+<p>VAT: £17.50</p>
+<p><strong>Total: £104.99</strong></p>
+saved INV-0042.json:
+{
+  "Number": "INV-0042",
+  "Customer": "Acme \u0026 Sons",
+  "Items": [
+    {
+      "Description": "Widget",
+      "Quantity": 3,
+      "UnitPence": 1250
+    },
+    {
+      "Description": "Gadget \u003clarge\u003e",
+      "Quantity": 1,
+      "UnitPence": 4999
+    }
+  ],
+  "VATRate": 0.2
+}

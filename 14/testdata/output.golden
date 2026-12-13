@@ -1,0 +1,10 @@
+catalogue API:
+{"availability":"low_stock","id":"MUG-01","price":"£12.99","title":"Gopher mug"}
+{"availability":"in_stock","id":"TEE-02","price":"£20.00","title":"Gopher tee"}
+{"availability":"discontinued","id":"CAP-03","price":"£15.00","title":"Gopher cap"}
+margin report:
+sku,cost_pence,price_pence,margin_pct,stock_value_pence
+MUG-01,420,1299,67.7,1260
+TEE-02,900,2000,55.0,36000
+CAP-03,600,1500,60.0,0
+can sell 4 mugs: false

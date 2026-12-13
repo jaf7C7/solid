@@ -1,0 +1,4 @@
+GET /hello 200 <duration>
+-> 200 "hello, gopher\n" cors="*"
+GET /hello 401 <duration>
+-> 401 "unauthorised\n" cors="*"

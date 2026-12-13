@@ -1,0 +1,4 @@
+a@example.com  days left=11  action=none
+b@example.com  days left= 1  action=send trial reminder
+c@example.com  days left= 0  action=charge card
+d@example.com  days left= 0  action=suspend access

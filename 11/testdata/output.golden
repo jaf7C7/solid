@@ -1,0 +1,3 @@
+new@example.com  -> sending welcome email: <error>
+NEW@example.com  -> already registered
+not-an-email     -> invalid email address

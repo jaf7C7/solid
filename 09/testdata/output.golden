@@ -1,0 +1,7 @@
+email kim@example.com: welcome aboard
+email kim@example.com: order o-1 confirmed (£25.99)
+warehouse: pick order o-1
+email kim@example.com: payment for o-1 failed: card expired
+warehouse: hold order o-1
+error: no handler for event main.OrderRefunded
+audit: [user registered: kim@example.com order placed: o-1 payment failed: o-1]

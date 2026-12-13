@@ -1,0 +1,4 @@
+memory region="eu-west-2" err=<nil>
+memory timeout="30s" err=<nil>
+file   region="eu-west-2" err=<nil>
+file   timeout="" err=reading setting "timeout": open $TMP/timeout: no such file or directory

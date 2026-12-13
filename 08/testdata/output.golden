@@ -1,0 +1,10 @@
+full report (err=<nil>):
+== Daily revenue ==
+2026-01-01 revenue £12,400
+2026-01-02 revenue £9,850
+2026-01-03 revenue £14,120
+(3 lines)
+
+preview (err=<nil>):
+== Daily revenue ==
+2026-01-01 revenue �

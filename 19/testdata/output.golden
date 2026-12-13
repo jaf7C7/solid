@@ -1,0 +1,10 @@
+sliceQueue:
+  applying 1: create table customers
+  applying 2: add column customers.email
+  applying 3: backfill customers.email from legacy table
+  applying 4: add unique index on customers.email
+pooledQueue:
+  applying 4: add unique index on customers.email
+  applying 3: backfill customers.email from legacy table
+  applying 2: add column customers.email
+  applying 1: create table customers

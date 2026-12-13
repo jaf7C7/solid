@@ -1,0 +1,23 @@
+--- csv (text/csv)
+name,email,signups
+Ada Lovelace,ada@example.com,12
+Alan Turing,alan@example.com,7
+--- json (application/json)
+[
+  {
+    "name": "Ada Lovelace",
+    "email": "ada@example.com",
+    "signups": 12
+  },
+  {
+    "name": "Alan Turing",
+    "email": "alan@example.com",
+    "signups": 7
+  }
+]
+--- tsv (text/tab-separated-values)
+name	email	signups
+Ada Lovelace	ada@example.com	12
+Alan Turing	alan@example.com	7
+--- xlsx (application/octet-stream)
+error: unsupported export format "xlsx"
