@@ -1,0 +1,13 @@
+t=0   get_product({'sku': 'MUG'}) -> 200 {"in_stock": true, "name": "Mug", "price_pence": 899, "sku": "MUG", "stock": 12}
+t=5   get_product({'sku': 'MUG'}) -> 200 {"in_stock": true, "name": "Mug", "price_pence": 899, "sku": "MUG", "stock": 12}
+t=6   quote({'sku': 'MUG', 'qty': 10}) -> 200 {"qty": 10, "sku": "MUG", "total_pence": 8091}
+t=7   quote({'sku': 'MUG', 'qty': 0}) -> 400 {"error": "qty must be at least 1"}
+t=70  get_product({'sku': 'HAT'}) -> 404 {"error": "not found: HAT"}
+t=71  get_product({'sku': 'MUG'}) -> 401 {"error": "invalid API key"}
+t=80  get_product({'sku': 'TEE'}) -> 200 {"in_stock": false, "name": "T-shirt", "price_pence": 1999, "sku": "TEE", "stock": 0}
+t=81  get_product({'sku': 'MUG'}) -> 200 {"in_stock": true, "name": "Mug", "price_pence": 899, "sku": "MUG", "stock": 12}
+t=82  get_product({'sku': 'TEE'}) -> 200 {"in_stock": false, "name": "T-shirt", "price_pence": 1999, "sku": "TEE", "stock": 0}
+t=83  get_product({'sku': 'MUG'}) -> 200 {"in_stock": true, "name": "Mug", "price_pence": 899, "sku": "MUG", "stock": 12}
+t=84  get_product({'sku': 'TEE'}) -> 200 {"in_stock": false, "name": "T-shirt", "price_pence": 1999, "sku": "TEE", "stock": 0}
+t=85  get_product({'sku': 'MUG'}) -> 429 {"error": "rate limit exceeded"}
+metrics: {'get_product.401': 1, 'get_product.404': 1, 'get_product.429': 1, 'get_product.cache_hits': 4, 'get_product.requests': 10, 'quote.400': 1, 'quote.requests': 2}

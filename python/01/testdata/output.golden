@@ -1,0 +1,21 @@
+loaded defaults.json
+loaded site.toml
+loaded legacy.ini
+loaded local.env
+error loading k8s.yaml: unsupported config format: .yaml
+{
+  "DEBUG": "true",
+  "LOG_LEVEL": "debug",
+  "database": {
+    "url": "postgres://db/shop"
+  },
+  "debug": false,
+  "mail": {
+    "host": "smtp.example.com",
+    "port": "587"
+  },
+  "server": {
+    "port": 8080,
+    "workers": 8
+  }
+}

@@ -1,0 +1,8 @@
+newsletter list:
+  jo.bloggs@gmail.com
+  sam@example.org
+accounts:
+  registered jo.smith@acme.co.uk
+  error: josmith@acme.co.uk is already registered
+  josmith@acme.co.uk logs in with "correct horse" -> jo.smith@acme.co.uk
+  j.o.smith+x@acme.co.uk logs in with "correct horse" -> jo.smith@acme.co.uk

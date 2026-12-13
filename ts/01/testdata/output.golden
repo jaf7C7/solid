@@ -1,0 +1,9 @@
+loyalty discount off, OSS VAT off:
+  Ada    discount £0.00  VAT £20.00  total £120.00
+  Aoife  discount £0.00  VAT £20.00  total £120.00
+loyalty discount on, OSS VAT off:
+  Ada    discount £5.00  VAT £19.00  total £114.00
+  Aoife  discount £0.00  VAT £20.00  total £120.00
+loyalty discount on, OSS VAT on:
+  Ada    discount £5.00  VAT £19.00  total £114.00
+  Aoife  discount £0.00  VAT £23.00  total £123.00

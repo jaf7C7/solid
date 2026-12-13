@@ -1,0 +1,7 @@
+Point route:
+  distinct stops: [Point(0, 0), Point(2, 3), Point(5, 1)]
+  visits to (2, 3): 2
+Waypoint route:
+  visits to (2, 3): 0
+  Waypoint(2, 3, 'cafe') == Point(2, 3): False
+  error: unhashable type: 'Waypoint'

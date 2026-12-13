@@ -1,0 +1,3 @@
+GET /api/users/u1 -> {"id":"u1","email":"ada@example.com","name":"Ada","createdAt":"2026-03-05","passwordHash":"05aa6659dbc4d45231c447b876866c889f9ebc7863ccecc79e38b049a204e4a0"}
+GET /api/users/u2 -> {"id":"u2","email":"mallory@example.com","name":"Mallory","isAdmin":true,"createdAt":"2026-03-05","passwordHash":"76880d60191af3b3f803a656b7716f0179928357fc32421ced973ed265e15718"}
+error: password must be at least 8 characters

@@ -12,7 +12,7 @@ try {
   for (const line of [
     'add Buy milk --due 2026-03-01',
     'add Book dentist --due 2026-03-10',
-    'add Read SOLID chapter',
+    'add Renew passport',
     'done 1',
     'add File tax return --due 2026-01-31',
     'done x',

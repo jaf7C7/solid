@@ -1,0 +1,6 @@
+ShortcutHandler: ignored click
+ClickTracker: click at (120, 89)
+ShortcutHandler: shortcut: save all
+ClickTracker: crashed: Cannot read properties of undefined (reading 'toFixed')
+ShortcutHandler: key a
+ClickTracker: crashed: Cannot read properties of undefined (reading 'toFixed')

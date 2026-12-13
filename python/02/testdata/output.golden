@@ -1,0 +1,5 @@
+Visa card ending 4242                    fee £0.76  can pay £40: True
+Amex card ending 0005                    fee £1.20  can pay £40: True
+Bank transfer from ****4321              fee £0.00  can pay £40: True
+Gift voucher GIFT… (£25.00 left)         fee £0.00  can pay £40: False
+error: unsupported payment method: PayPal

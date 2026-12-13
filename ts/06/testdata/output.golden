@@ -1,0 +1,13 @@
+evening:
+  Lounge lamp  on, 100%, #ffffff
+  TV plug      on
+  Hallway      heating to 19°C, battery 12%
+movie night:
+  Lounge lamp  on, 20%, #ff9e40
+  TV plug      on
+  Hallway      heating to 19°C, battery 12%
+good night:
+  Lounge lamp  off
+  TV plug      off
+  Hallway      off
+low batteries: Hallway

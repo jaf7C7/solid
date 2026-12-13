@@ -36,7 +36,7 @@ func (f *fileStore) save(poll string, counts map[string]int) error {
 	return os.WriteFile(filepath.Join(f.dir, poll+".json"), b, 0o644)
 }
 
-var store = &fileStore{dir: filepath.Join(os.TempDir(), "polls")}
+var store = &fileStore{dir: filepath.Join(os.TempDir(), fmt.Sprintf("polls-%d", os.Getpid()))}
 
 var polls = map[string][]string{
 	"lunch": {"pizza", "sushi", "salad"},

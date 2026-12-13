@@ -20,7 +20,6 @@ type cachePlugin struct {
 	mu      sync.Mutex
 	size    int
 	entries map[string]string
-	hits    int
 }
 
 func (c *cachePlugin) Name() string { return "cache" }
@@ -66,7 +65,7 @@ func (c *cachePlugin) Health() error {
 func (c *cachePlugin) Metrics() map[string]float64 {
 	c.mu.Lock()
 	defer c.mu.Unlock()
-	return map[string]float64{"entries": float64(len(c.entries)), "hits": float64(c.hits)}
+	return map[string]float64{"entries": float64(len(c.entries))}
 }
 
 // bannerPlugin prints a message when the host starts.

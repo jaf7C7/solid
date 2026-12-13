@@ -1,0 +1,8 @@
+Inventory:
+  latest 2: +1000 WASHER, -80 NUT-M6
+  latest 2 again: +1000 WASHER, -80 NUT-M6
+  movements recorded: 5
+HighVolumeInventory:
+  latest 2: +1000 WASHER, -80 NUT-M6
+  latest 2 again: -120 BOLT-M6, +500 NUT-M6
+  movements recorded: 1

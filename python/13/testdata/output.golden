@@ -1,0 +1,7 @@
+Date         Customer  Qty      Total  Status
+-----------  --------  ---  ---------  ---------
+01 Mar 2026  Ada         2     £45.98  SHIPPED
+03 Mar 2026  Grace      12  £1,250.00  PENDING
+04 Mar 2026  Linus       1      £9.99  CANCELLED
+
+error: don't know how to format column 'discount'

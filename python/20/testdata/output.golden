@@ -1,0 +1,8 @@
+basket £18.50, 1.5kg:
+  Royal Mail       total £23.15
+  Courier          error: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+  Click & collect  total £18.50
+basket £64.00, 1.5kg:
+  Royal Mail       total £64.00
+  Courier          total £64.00
+  Click & collect  total £64.00

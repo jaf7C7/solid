@@ -1,0 +1,8 @@
+/orders/1 -> {"id":"1","total":1999}
+/orders/1 -> {"id":"1","total":1999}
+/orders/2 -> {"id":"2","total":1999}
+/orders/3 -> {"id":"3","total":1999}
+/orders/4 -> error: GET /orders/4 failed with 500
+/orders/9 -> error: GET /orders/9 failed with 404
+transport log: POST /oauth/token, GET /orders/1, GET /orders/2, sleep 100ms, GET /orders/2, sleep 200ms, GET /orders/2, GET /orders/3, POST /oauth/token, GET /orders/3, GET /orders/4, sleep 100ms, GET /orders/4, sleep 200ms, GET /orders/4, GET /orders/9
+stats: {"requests":10,"retries":4,"cacheHits":1,"tokenRefreshes":2}

@@ -1,18 +1,21 @@
 # SOLID exercises
 
-Two independent sets of exercises for practising the SOLID principles (Single
-Responsibility, Open/Closed, Liskov Substitution, Interface Segregation and
-Dependency Inversion):
+Four independent sets of exercises for practising the SOLID principles
+(Single Responsibility, Open/Closed, Liskov Substitution, Interface
+Segregation and Dependency Inversion):
 
 | Directory | Language | Exercises | Requirements |
 |---|---|---|---|
 | [`go/`](go/README.md) | Go | 20 | Go 1.22+ |
 | [`js/`](js/README.md) | JavaScript (ES modules) | 20 | Node.js 22+ |
+| [`ts/`](ts/README.md) | TypeScript | 20 | Node.js 22.18+ (TypeScript optional, for type checking) |
+| [`python/`](python/README.md) | Python | 20 | Python 3.11+ |
 
 Every exercise is a small program that violates exactly one principle, with
 four exercises per principle in each set. The exercises are numbered in random
 order, and nothing but the code itself hints at which principle is involved.
-The JavaScript exercises are new problems, not translations of the Go ones.
+Each set has its own problems, written to suit that language rather than
+translated from the others.
 
 For each exercise:
 
@@ -31,4 +34,6 @@ Each exercise also has:
   accident. Decode it only after you've committed to an answer, e.g.
   `base64 -d go/07/.answer`.
 
-See each set's README for how to run the programs and tests.
+See each set's README for how to run the programs and tests. Nothing needs
+installing apart from the language itself; the TypeScript set's optional
+type check needs `npm install`.

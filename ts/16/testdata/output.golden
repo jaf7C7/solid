@@ -1,0 +1,7 @@
+25 mm = 2.5 cm
+1.8 m = 5.9055 ft
+12 in = 30.48 cm
+26.2 mi = 42.1648 km
+6 ft -> cm: error: don't know how to convert ft to cm
+5 km -> ft: error: don't know how to convert km to ft
+3 in -> mm: error: don't know how to convert in to mm

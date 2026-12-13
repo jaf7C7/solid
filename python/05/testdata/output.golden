@@ -1,0 +1,8 @@
+error: price must be positive
+KETTLE: £29.99 -> £32.99
+MUG: £6.50 -> £7.99
+TEAPOT: £185.00 -> £190.00
+
+KETTLE   Kettle         £32.99
+MUG      Mug            £7.99
+TEAPOT   Teapot         £190.00

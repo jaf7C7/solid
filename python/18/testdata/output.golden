@@ -1,0 +1,8 @@
+Transaction:
+   sent £20.00 from alice to bob
+   declined: bob has £30.00
+   balances: {'alice': 3000, 'bob': 3000}
+BatchTransaction:
+   sent £20.00 from alice to bob
+   sent £90.00 from bob to alice
+   balances: {'alice': 3000, 'bob': 3000}

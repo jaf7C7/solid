@@ -1,0 +1,4 @@
+Connection: overdue = INV-2
+  events: connect, select invoices
+PooledConnection: error: call acquire() before query()
+  events: (none)

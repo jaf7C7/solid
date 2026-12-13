@@ -28,9 +28,9 @@ with `testdata/output.golden`. It checks only what the program prints, so it
 keeps working however much you restructure the modules:
 
 ```sh
-node --test                          # everything (or: npm test)
-node --test 07                       # one exercise
-UPDATE_GOLDEN=1 node --test 07       # accept the current output as the new golden file
+node --test                                   # everything (or: npm test)
+node --test '07/*.test.js'                    # one exercise
+UPDATE_GOLDEN=1 node --test '07/*.test.js'    # accept the current output as the new golden file
 ```
 
 The golden files capture current behaviour **exactly, bugs included**. If a

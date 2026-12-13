@@ -1,0 +1,3 @@
+KETTLE: couldn't check stock (ConnectionRefusedError)
+MUG: you can order at most 10
+TEAPOT: couldn't check stock (ConnectionRefusedError)

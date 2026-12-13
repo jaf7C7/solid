@@ -2,7 +2,7 @@
 Added #1
 > add Book dentist --due 2026-03-10
 Added #2
-> add Read SOLID chapter
+> add Renew passport
 Added #3
 > done 1
 Completed #1
@@ -15,11 +15,11 @@ unknown command "archive"
 > list
 [x]  1. Buy milk (due 2026-03-01)
 [ ]  2. Book dentist (due 2026-03-10)
-[ ]  3. Read SOLID chapter
+[ ]  3. Renew passport
 [ ]  4. File tax return (due 2026-01-31)  << OVERDUE
 
 reloaded from disk:
 [x]  1. Buy milk (due 2026-03-01)
 [ ]  2. Book dentist (due 2026-03-10)
-[ ]  3. Read SOLID chapter
+[ ]  3. Renew passport
 [ ]  4. File tax return (due 2026-01-31)  << OVERDUE

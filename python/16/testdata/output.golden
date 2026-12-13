@@ -1,0 +1,10 @@
+works first time: ok
+two blips: ok after retries
+    attempt 1 failed (ConnectionError), waiting 0.1s
+    attempt 2 failed (TimeoutError), waiting 0.2s
+bad request: gave up: ValueError
+service down: gave up: ConnectionError
+    attempt 1 failed (ConnectionError), waiting 0.1s
+    attempt 2 failed (ConnectionError), waiting 0.2s
+    attempt 3 failed (ConnectionError), waiting 0.4s
+took at least 0.9 seconds: True

@@ -1,0 +1,2 @@
+to memory: 29 bytes, ['notes.txt', 'photos/cat.jpg']
+to zip: error: ZipArchive is not a FileStore

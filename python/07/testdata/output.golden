@@ -1,0 +1,4 @@
+dict: type=application/json json=True max_age=300
+Headers: type=application/octet-stream json=False max_age=0
+Headers(dict): type=application/json json=True max_age=300
+error: KeyError 'content-type'

@@ -1,0 +1,10 @@
+company hit target: True
+  Ada    engineer   leave 30 days  bonus £ 6,500.00  expense limit £500
+  Grace  manager    leave 28 days  bonus £12,000.00  expense limit £5,000
+  Linus  contractor leave  0 days  bonus £     0.00  expense limit £500
+  Tim    error: unknown role 'apprentice'
+company hit target: False
+  Ada    engineer   leave 30 days  bonus £     0.00  expense limit £500
+  Grace  manager    leave 28 days  bonus £ 4,000.00  expense limit £5,000
+  Linus  contractor leave  0 days  bonus £     0.00  expense limit £500
+  Tim    error: unknown role 'apprentice'

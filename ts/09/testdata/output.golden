@@ -1,0 +1,15 @@
+Sales
+=====
+Product       Qty  Revenue
+Notebook      12   £59.88
+Fountain pen  3    £74.97
+Ink (blue)    7    £45.50
+Total revenue: £180.35
+
+Stock
+=====
+Product       On hand  Reorder at
+Notebook      40       10
+Fountain pen  2        5
+Ink (blue)    5        5
+Reorder now: Fountain pen, Ink (blue)

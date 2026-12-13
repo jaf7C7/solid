@@ -1,0 +1,4 @@
+list: {'count': 5, 'mean': 20.25, 'min': 18.5, 'max': 22.0}
+log: error: readings must be a sequence, not generator
+recent: {'count': 3, 'mean': 21.25, 'min': 20.5, 'max': 22.0}
+recent, copied to a list: {'count': 3, 'mean': 21.25, 'min': 20.5, 'max': 22.0}
